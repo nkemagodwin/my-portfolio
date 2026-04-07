@@ -1,0 +1,71 @@
+        .gradiant-articles {
+            background: linear-gradient(135deg, #ffffff 0%, #f8f9ff 100%);
+        }
+
+        /* animated tech strip */
+        .scroll.imgBox {
+            width: 100%;
+            overflow: hidden;
+            display: flex;
+            white-space: nowrap;
+            position: relative;
+        }
+
+        .scroll.imgBox>div {
+            display: flex;
+            gap: 2.5rem;
+            animation: scrollVar var(--time, 20s) linear infinite;
+            flex-shrink: 0;
+        }
+
+        .scroll.imgBox:hover>div {
+            animation-play-state: paused;
+        }
+
+        @keyframes scrollVar {
+            0% {
+                transform: translateX(0);
+            }
+
+            100% {
+                transform: translateX(-100%);
+            }
+        }
+
+        .scroll.imgBox img {
+            height: 50px;
+            width: auto;
+            object-fit: contain;
+            transition: all 0.2s ease;
+        }
+
+        .scroll.imgBox img:hover {
+            filter: grayscale(0%);
+            transform: scale(1.05);
+        }
+
+        .profile-pulse {
+            animation: softPulse 2.5s infinite;
+        }
+
+        @keyframes softPulse {
+            0% {
+                box-shadow: 0 0 0 0 rgba(168, 85, 247, 0.4);
+            }
+
+            70% {
+                box-shadow: 0 0 0 12px rgba(168, 85, 247, 0);
+            }
+
+            100% {
+                box-shadow: 0 0 0 0 rgba(168, 85, 247, 0);
+            }
+        }
+
+        .resume-card {
+            transition: all 0.2s ease;
+        }
+
+        .resume-card:hover {
+            transform: translateY(-3px);
+        }

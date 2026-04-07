@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NKemakolam Godwin Kanu · Full‑Stack Engineer · Resume</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Nothing+You+Could+Do&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <script src="https://unpkg.com/typewriter-effect@latest/dist/core.js"></script>
+   <link rel="stylesheet" href="app.css">
+</head>
+
+<body class="bg-black text-white font-['Lato',sans-serif]">
+
+    <!-- ========== HEADER ========== -->
+    <header>
+        <div class="mx-auto sm:px-7 px-4 max-w-screen-xl py-6">
+            <nav class="flex px-4 xl:px-0 items-center" aria-label="Global">
+                <a class="text-2xl font-semibold tracking-tight" href="#"><span class="text-orange-500">NKEM</span><span class="text-white">AKOL</span><span class="text-purple-500">AM</span>
+                    ~ <span class="text-white">GOD</span><span class="text-purple-500">WIN</span></a>
+                <div class="flex flex-row items-center gap-6 ml-auto">
+                    <a class="font-medium text-white" href="#hero">Home</a>
+                    <a class="font-medium text-gray-400 hover:text-white transition" href="#experience">Experience</a>
+                    <a class="font-medium text-gray-400 hover:text-white transition" href="#projects">Projects</a>
+                    <a class="font-medium text-gray-400 hover:text-white transition" href="#contact">Contact</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ========== HERO / PROFILE SECTION (RESUME INTRO) ========== -->
+    <section id="hero" class="bg-gradient-to-b from-black to-slate-950">
+        <div class="mx-auto sm:px-7 px-4 max-w-screen-xl">
+            <div class="gap-x-6 px-4 py-12 pb-20 lg:py-20 mx-auto lg:grid xl:px-0 lg:grid-cols-12 items-center">
+                <!-- Profile Picture with badge -->
+                <div class="lg:col-span-3 flex justify-center lg:justify-start mb-8 lg:mb-0" data-aos="fade-right" data-aos-delay="50">
+                    <div class="relative">
+                        <div class="w-40 h-40 md:w-52 md:h-52 rounded-full overflow-hidden border-4 border-purple-500/70 profile-pulse shadow-2xl">
+                            <img src="royc.jpeg" alt="NKemakolam Godwin Kanu"
+                                class="w-full h-full object-cover object-top"
+                                onerror="this.src='https://ui-avatars.com/api/?name=NKemakolam+Kanu&background=7c3aed&color=fff&bold=true&size=128'">
+                        </div>
+                        <div class="absolute bottom-2 right-2 bg-purple-600 rounded-full p-1.5 border-2 border-black">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <!-- Intro + typewriter -->
+                <div class="lg:col-span-9">
+                    <div id="typing" class="font-sans font-semibold text-purple-300/80 text-xl md:text-2xl mb-3"></div>
+                    <div data-aos="fade-down" data-aos-delay="50">
+                        <h1 class="text-5xl lg:text-7xl font-bold leading-tight">NKemakolam <br><span class="text-purple-500">Godwin Kanu</span></h1>
+                        <p class="text-2xl text-gray-300 mt-3 border-l-4 border-purple-500 pl-4">Full‑Stack Engineer · AI Architect · Tech Lead</p>
+                    </div>
+                    <div data-aos="fade-down" data-aos-delay="100" class="mt-6">
+                        <p class="max-w-3xl text-gray-200 text-lg leading-relaxed">
+                            Senior full‑stack engineer with <span class="text-purple-400 font-bold">8+ years</span> of experience in designing scalable SaaS platforms, AI-driven applications, and cloud-native systems. 
+                            Passionate about bridging product vision with clean, maintainable code. Open for freelance, contract, or full‑time collaborations.
+                        </p>
+                        <div class="flex flex-wrap gap-4 mt-6">
+                            <a href="#contact" class="bg-purple-600 hover:bg-purple-700 text-white font-bold py-2.5 px-6 rounded-3xl transition shadow-lg shadow-purple-900/30 flex items-center gap-2"><i class="bi bi-envelope-fill"></i> Hire me</a>
+                            <a href="#experience" class="border border-purple-500 text-purple-400 font-medium py-2.5 px-6 rounded-3xl hover:bg-purple-500/10 transition flex items-center gap-2"><i class="bi bi-briefcase-fill"></i> Work history</a>
+                            <a href="#" class="text-gray-300 hover:text-white transition border border-gray-600 py-2.5 px-6 rounded-3xl flex items-center gap-2"><i class="bi bi-download"></i> Resume PDF</a>
+                        </div>
+                        <!-- quick contact chips -->
+                        <div class="flex flex-wrap gap-4 mt-5 text-sm text-gray-400">
+                            <span><i class="bi bi-geo-alt-fill text-purple-400 mr-1"></i> Lagos, NG / Remote</span>
+                            <span><i class="bi bi-envelope-paper-fill text-purple-400 mr-1"></i> godwin@nkemakolam.dev</span>
+                            <span><i class="bi bi-phone-fill text-purple-400 mr-1"></i> +234 812 345 6789</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== STATS / QUICK FACTS (RESUME HIGHLIGHTS) ========== -->
+    <section class="bg-black border-t border-gray-800 py-12">
+        <div class="max-w-screen-xl mx-auto sm:px-7 px-4 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+            <div data-aos="zoom-in"><div class="text-4xl font-bold text-purple-400">8+</div><div class="text-gray-400">Years exp.</div></div>
+            <div data-aos="zoom-in" data-aos-delay="100"><div class="text-4xl font-bold text-purple-400">35+</div><div class="text-gray-400">Projects shipped</div></div>
+            <div data-aos="zoom-in" data-aos-delay="200"><div class="text-4xl font-bold text-purple-400">12</div><div class="text-gray-400">Tech stacks</div></div>
+            <div data-aos="zoom-in" data-aos-delay="300"><div class="text-4xl font-bold text-purple-400">100%</div><div class="text-gray-400">Client satisfaction</div></div>
+        </div>
+    </section>
+
+    <!-- ========== WORK EXPERIENCE (RESUME CORE) ========== -->
+    <section id="experience" class="bg-white text-black py-16">
+        <div class="max-w-screen-xl mx-auto sm:px-7 px-4">
+            <div class="text-center mb-12" data-aos="fade-up">
+                <h2 class="text-4xl lg:text-6xl font-medium"><span class="text-purple-500 font-bold" style="font-family: 'Nothing You Could Do', cursive;">Professional</span> Experience</h2>
+                <div class="w-24 h-1 bg-purple-500 mx-auto mt-4 rounded-full"></div>
+            </div>
+            <div class="space-y-10">
+                <!-- Exp 1 -->
+                <div class="bg-gray-50 rounded-2xl p-6 md:p-8 shadow-sm resume-card" data-aos="fade-right">
+                    <div class="flex flex-wrap justify-between items-start gap-3 border-b border-gray-200 pb-4 mb-4">
+                        <div><h3 class="text-2xl font-bold">Senior Full‑Stack Engineer</h3><p class="text-purple-600 font-semibold">TechScale AI · San Francisco (Remote)</p></div>
+                        <span class="bg-purple-100 text-purple-700 px-4 py-1 rounded-full text-sm">2022 – Present</span>
+                    </div>
+                    <ul class="list-disc list-inside space-y-2 text-gray-700 ml-2">
+                        <li>Led development of AI-powered analytics platform serving 200+ enterprise clients, improving data processing speed by 40%.</li>
+                        <li>Architectured micro-frontends with Next.js and NestJS, reducing deployment conflicts by 60%.</li>
+                        <li>Integrated LLM (GPT-4) pipelines for automated reporting, generating $1.2M ARR increase.</li>
+                        <li>Mentored 4 junior engineers and conducted technical interviews.</li>
+                    </ul>
+                </div>
+                <!-- Exp 2 -->
+                <div class="bg-gray-50 rounded-2xl p-6 md:p-8 shadow-sm resume-card" data-aos="fade-right" data-aos-delay="100">
+                    <div class="flex flex-wrap justify-between items-start gap-3 border-b border-gray-200 pb-4 mb-4">
+                        <div><h3 class="text-2xl font-bold">Full‑Stack Developer (Contract)</h3><p class="text-purple-600 font-semibold">FinScale · Lagos / Remote</p></div>
+                        <span class="bg-purple-100 text-purple-700 px-4 py-1 rounded-full text-sm">2019 – 2022</span>
+                    </div>
+                    <ul class="list-disc list-inside space-y-2 text-gray-700 ml-2">
+                        <li>Built a B2B payment orchestration platform using React, Node.js, and PostgreSQL, handling $5M+ in transactions.</li>
+                        <li>Designed event-driven architecture with RabbitMQ and AWS Lambda, reducing latency by 35%.</li>
+                        <li>Implemented OAuth2 + MFA, achieving SOC2 compliance.</li>
+                    </ul>
+                </div>
+                <!-- Exp 3 -->
+                <div class="bg-gray-50 rounded-2xl p-6 md:p-8 shadow-sm resume-card" data-aos="fade-right" data-aos-delay="200">
+                    <div class="flex flex-wrap justify-between items-start gap-3 border-b border-gray-200 pb-4 mb-4">
+                        <div><h3 class="text-2xl font-bold">Software Engineer (Frontend focus)</h3><p class="text-purple-600 font-semibold">Crework Studio · Abuja</p></div>
+                        <span class="bg-purple-100 text-purple-700 px-4 py-1 rounded-full text-sm">2017 – 2019</span>
+                    </div>
+                    <ul class="list-disc list-inside space-y-2 text-gray-700 ml-2">
+                        <li>Developed 15+ responsive web apps for startups, increasing client retention by 45%.</li>
+                        <li>Collaborated with designers to build component libraries in Storybook + Tailwind.</li>
+                        <li>Migrated legacy AngularJS apps to React, improving performance scores by 50%.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SKILLS & TOOLS (TECH STACK SHOWCASE) ========== -->
+    <section class="bg-black py-16">
+        <div class="max-w-screen-xl mx-auto sm:px-7 px-4">
+            <div class="text-center mb-10" data-aos="fade-up">
+                <h2 class="text-4xl lg:text-6xl font-medium"><span class="text-purple-500 font-bold" style="font-family: 'Nothing You Could Do', cursive;">Core</span> Competencies</h2>
+                <p class="text-gray-400 mt-3 text-lg">Modern stacks · Cloud · AI · Developer tooling</p>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-5 mb-12">
+                <div class="bg-gray-900/60 p-4 rounded-xl text-center"><i class="bi bi-code-slash text-3xl text-purple-400"></i><p class="font-bold mt-2">React/Next.js</p><span class="text-xs text-gray-400">Expert</span></div>
+                <div class="bg-gray-900/60 p-4 rounded-xl text-center"><i class="bi bi-node-plus text-3xl text-purple-400"></i><p class="font-bold mt-2">Node.js / Python</p><span class="text-xs text-gray-400">Advanced</span></div>
+                <div class="bg-gray-900/60 p-4 rounded-xl text-center"><i class="bi bi-cloud-arrow-up text-3xl text-purple-400"></i><p class="font-bold mt-2">AWS/GCP/Azure</p><span class="text-xs text-gray-400">Certified</span></div>
+                <div class="bg-gray-900/60 p-4 rounded-xl text-center"><i class="bi bi-graph-up text-3xl text-purple-400"></i><p class="font-bold mt-2">AI/LLM</p><span class="text-xs text-gray-400">RAG, LangChain</span></div>
+            </div>
+            <!-- Scrolling logos -->
+            <div class="scroll imgBox mt-6" style="--time:25s">
+                <div>
+                    <img class="grayscale hover:grayscale-0" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg">
+                    <img class="grayscale" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg">
+                    <img class="grayscale" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg">
+                    <img class="grayscale" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg">
+                    <img class="grayscale" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg">
+                    <img class="grayscale" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg">
+                    <img class="grayscale" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg">
+                    <img class="grayscale" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg">
+                    <img class="grayscale" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg">
+                    <img class="grayscale" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg">
+                </div>
+                <div aria-hidden="true">
+                    <img class="grayscale" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg">
+                    <img class="grayscale" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg">
+                    <img class="grayscale" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg">
+                    <img class="grayscale" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg">
+                    <img class="grayscale" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg">
+                    <img class="grayscale" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg">
+                    <img class="grayscale" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg">
+                    <img class="grayscale" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg">
+                    <img class="grayscale" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg">
+                    <img class="grayscale" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PROJECTS (RESUME WORK SAMPLES) ========== -->
+    <section id="projects" class="bg-white text-black gradiant-articles py-16">
+        <div class="max-w-screen-xl mx-auto sm:px-7 px-4">
+            <div class="text-center mb-12" data-aos="fade-up">
+                <h2 class="text-4xl lg:text-6xl font-medium"><span class="text-purple-500 font-bold" style="font-family: 'Nothing You Could Do', cursive;">Featured</span> Projects</h2>
+                <span class="text-gray-600 text-lg">Real impact, full‑stack implementations</span>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition" data-aos="flip-left">
+                    <img class="h-52 w-full object-cover" src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=2070&auto=format" alt="AI Analytics">
+                    <div class="p-6">
+                        <div class="flex gap-2 mb-3"><span class="bg-purple-100 text-purple-700 text-xs px-3 py-1 rounded-full">Next.js</span><span class="bg-gray-100 text-gray-700 text-xs px-3 py-1 rounded-full">LangChain</span></div>
+                        <h3 class="text-xl font-bold">InsightAI – LLM Analytics Hub</h3>
+                        <p class="text-gray-600 mt-2">Interactive dashboard with natural language querying over business data. Used by 50+ internal teams.</p>
+                        <div class="mt-4 text-sm text-purple-600"><i class="bi bi-github"></i> github.com/nkemakolam/insightai</div>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition" data-aos="flip-left" data-aos-delay="100">
+                    <img class="h-52 w-full object-cover" src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=2015&auto=format" alt="Marketplace">
+                    <div class="p-6">
+                        <div class="flex gap-2 mb-3"><span class="bg-purple-100 text-purple-700 text-xs px-3 py-1 rounded-full">React</span><span class="bg-gray-100 text-gray-700 text-xs px-3 py-1 rounded-full">Node</span><span class="bg-gray-100 text-gray-700 text-xs px-3 py-1 rounded-full">Stripe</span></div>
+                        <h3 class="text-xl font-bold">MarketFlow – Headless Commerce</h3>
+                        <p class="text-gray-600 mt-2">B2B e‑commerce platform with real‑time inventory, GraphQL API, and subscription billing.</p>
+                        <div class="mt-4 text-sm text-purple-600"><i class="bi bi-link-45deg"></i> marketflow.demo</div>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition" data-aos="flip-left" data-aos-delay="200">
+                    <img class="h-52 w-full object-cover" src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?q=80&w=2070&auto=format" alt="DevOps">
+                    <div class="p-6">
+                        <div class="flex gap-2 mb-3"><span class="bg-purple-100 text-purple-700 text-xs px-3 py-1 rounded-full">Terraform</span><span class="bg-gray-100 text-gray-700 text-xs px-3 py-1 rounded-full">K8s</span></div>
+                        <h3 class="text-xl font-bold">PulseOps – Internal Dev Platform</h3>
+                        <p class="text-gray-600 mt-2">Self‑service infrastructure portal that reduced deployment time from days to hours for 15+ teams.</p>
+                        <div class="mt-4 text-sm text-purple-600"><i class="bi bi-box-arrow-up-right"></i> case study</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== EDUCATION & CERTIFICATIONS ========== -->
+    <section class="bg-black py-16">
+        <div class="max-w-screen-xl mx-auto sm:px-7 px-4">
+            <div class="grid md:grid-cols-2 gap-10">
+                <div data-aos="fade-right">
+                    <h3 class="text-3xl font-bold flex items-center gap-2"><i class="bi bi-mortarboard-fill text-purple-500"></i> Education</h3>
+                    <div class="mt-6 space-y-5">
+                        <div><p class="font-bold text-xl">M.Sc. Software Engineering</p><p class="text-purple-400">University of Lagos · 2018 – 2020</p><p class="text-gray-400">Specialization in distributed systems & cloud computing.</p></div>
+                        <div><p class="font-bold text-xl">B.Eng. Computer Engineering</p><p class="text-purple-400">Federal University of Technology, Akure · 2013 – 2017</p><p class="text-gray-400">First Class Honours, thesis on IoT data pipelines.</p></div>
+                    </div>
+                </div>
+                <div data-aos="fade-left">
+                    <h3 class="text-3xl font-bold flex items-center gap-2"><i class="bi bi-patch-check-fill text-purple-500"></i> Certifications</h3>
+                    <div class="mt-6 space-y-3">
+                        <div class="flex items-center gap-3"><i class="bi bi-check-circle-fill text-green-400"></i><span>AWS Certified Solutions Architect – Associate</span></div>
+                        <div class="flex items-center gap-3"><i class="bi bi-check-circle-fill text-green-400"></i><span>Kubernetes Certified Application Developer (CKAD)</span></div>
+                        <div class="flex items-center gap-3"><i class="bi bi-check-circle-fill text-green-400"></i><span>Meta Backend Professional Certificate</span></div>
+                        <div class="flex items-center gap-3"><i class="bi bi-check-circle-fill text-green-400"></i><span>DeepLearning.AI – ChatGPT Prompt Engineering</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT & NEWSLETTER (RESUME FOOTER) ========== -->
+    <section id="contact" class="bg-white py-16">
+        <div class="max-w-screen-xl mx-auto sm:px-7 px-4">
+            <div class="bg-gradient-to-br from-gray-50 to-white rounded-3xl shadow-xl p-8 md:p-12">
+                <div class="lg:flex lg:items-center lg:justify-between">
+                    <div class="mb-6 lg:mb-0">
+                        <h2 class="text-3xl md:text-5xl font-bold">Let’s <span class="text-purple-500" style="font-family: 'Nothing You Could Do', cursive;">collaborate</span></h2>
+                        <p class="text-gray-600 text-lg mt-2">Open for freelance, contract, or full‑time opportunities.</p>
+                        <div class="flex flex-wrap gap-4 mt-6">
+                            <a href="mailto:godwin@nkemakolam.dev" class="bg-purple-600 text-white px-6 py-3 rounded-full flex items-center gap-2 hover:bg-purple-700"><i class="bi bi-envelope-fill"></i> godwin@nkemakolam.dev</a>
+                            <a href="#" class="border border-purple-500 text-purple-600 px-6 py-3 rounded-full flex items-center gap-2 hover:bg-purple-50"><i class="bi bi-calendar-check"></i> Schedule a chat</a>
+                        </div>
+                    </div>
+                    <div class="flex gap-6 text-3xl text-gray-600">
+                        <a href="#" class="hover:text-purple-600 transition"><i class="bi bi-github"></i></a>
+                        <a href="#" class="hover:text-purple-600 transition"><i class="bi bi-linkedin"></i></a>
+                        <a href="#" class="hover:text-purple-600 transition"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#" class="hover:text-purple-600 transition"><i class="bi bi-stack-overflow"></i></a>
+                    </div>
+                </div>
+                <hr class="my-8 border-gray-200">
+                <div class="grid md:grid-cols-2 gap-6 items-center">
+                    <div><p class="font-semibold text-gray-700"><i class="bi bi-newspaper text-purple-500 mr-2"></i> Subscribe for tech insights & resume updates</p></div>
+                    <div class="flex flex-col sm:flex-row gap-3">
+                        <input type="email" placeholder="Your best email" class="border border-gray-300 rounded-full px-5 py-2 focus:outline-purple-500">
+                        <button class="bg-purple-600 text-white px-6 py-2 rounded-full hover:bg-purple-700">Subscribe →</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="bg-black border-t border-gray-800 py-8">
+        <div class="max-w-screen-xl mx-auto sm:px-7 px-4 flex flex-col md:flex-row justify-between items-center gap-4">
+            <a class="text-2xl font-semibold" href="#">NKG<span class="text-purple-500">.</span>engineer</a>
+            <p class="text-gray-500 text-sm">© <span id="newYear"></span> NKemakolam Godwin Kanu — Full‑Stack Resume. Built with ☕ and Tailwind.</p>
+            <div class="text-gray-500 text-sm"><i class="bi bi-geo-alt-fill"></i> Available worldwide / remote</div>
+        </div>
+    </footer>
+
+    <script>
+        var app = document.getElementById('typing');
+        var typewriter = new Typewriter(app, { loop: true, delay: 55 });
+        typewriter.typeString('⚡ NKemakolam Godwin Kanu · Full‑Stack Engineer')
+            .pauseFor(3000)
+            .deleteAll(15)
+            .typeString('🚀 8+ years · React · Node · Python · Cloud · AI')
+            .pauseFor(3000)
+            .deleteAll(15)
+            .typeString('📄 35+ successful deliveries · Let\'s build')
+            .pauseFor(3000)
+            .start();
+
+        document.getElementById('newYear').textContent = new Date().getFullYear();
+    </script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script> AOS.init({ duration: 700, once: true }); </script>
+</body>
+
+</html>
